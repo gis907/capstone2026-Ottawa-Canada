@@ -21,8 +21,8 @@ Data/
     └── Spatial_Signature/
         ├── Human/                                          KDE maps for each model plus an comparison overview, 6 in total
         └── LLM/            
-            ├── Prameter_comparison/                        KDE map comparison of GPT-5.5 with the temperature values (0, 0.5, 1, 1.5);                                                                        16 figures with 4 maps
-            └── Model_comparison/                           KDE map comparison of  GPT-5.5, Claude Opus 4.8, and Gemini 3.5 Flash with medium                                                                  reasoning effort; 16 figures with 3 maps
+            ├── Prameter_comparison/                        KDE map comparison of GPT-5.5 with the temperature values (0, 0.5, 1, 1.5); 16 figures with 4 maps
+            └── Model_comparison/                           KDE map comparison of  GPT-5.5, Claude Opus 4.8, and Gemini 3.5 Flash with medium reasoning effort; 16 figures with 3 maps
     ├── Semantic_Signature/
     │   ├── LLM/                             
             ├── Cross_perspective_Jaccard_Index/            18 bar charts
